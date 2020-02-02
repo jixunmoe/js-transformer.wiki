@@ -1,6 +1,3 @@
-Mixins
-======
-
 Mixins are used to extend the transformer method, handle different cases as the transformer walks through blocks.
 
 See: [mixinSimple.js#L28-L62](https://github.com/JixunMoe/js-transformer/blob/1ba98af163ad094229a225d1e615193c28c4cf2d/src/mixin/mixinSimple.js#L28-L62) for more examples.
