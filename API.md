@@ -32,6 +32,15 @@ Variable `v` will be `[true, "hello!"]`.
 
 If failed, `!v[0]` will evaluate to `true` (i.e. it will be guaranteed to be a falsy value but not `false`).
 
+Alternative way:
+
+```js
+const [ok, value] = transformer.castToLiteral(...);
+if (ok) {
+  ...
+}
+```
+
 ### `transformer.castAllToLiteral(blocks)`
 
 Similar to `transformer.castToLiteral` but error checks are done for each item before returning.
@@ -51,7 +60,7 @@ The variable `v` will be `["hello!", 2]`.
 If failed, a falsy will be returned.
 
 ```js
-const v = transformer.castToLiteral(null);
+const v = transformer.castAllToLiteral(null);
 
 // v === null
 ```
