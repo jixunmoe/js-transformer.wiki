@@ -57,7 +57,7 @@ const v = transformer.castToLiteral([{
 
 The variable `v` will be `["hello!", 2]`.
 
-If failed, a falsy will be returned.
+If failed, a falsy will be returned (i.e. no array).
 
 ```js
 const v = transformer.castAllToLiteral(null);
