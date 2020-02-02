@@ -8,9 +8,9 @@ See: [mixinSimple.js#L28-L62](https://github.com/JixunMoe/js-transformer/blob/1b
 Available mixin:
 
 * `simple`: Some simple constant folding and re-structuring.
+* `scope`: experimental & simple case only; constant variable value annotator & replace mixin.
 * [`jsfuck`](http://www.jsfuck.com/): unsafe
 * [`aaencode`](http://utf-8.jp/public/aaencode.html): unmodified version only.
-* `scope`: broken; constant variable value annotator & replace tool.
 
 ## Usage
 
