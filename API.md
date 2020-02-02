@@ -50,7 +50,7 @@ The variable `v` will be `["hello!", 2]`.
 
 If failed, a falsy will be returned.
 
-```
+```js
 const v = transformer.castToLiteral(null);
 
 // v === null
